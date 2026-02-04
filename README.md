@@ -42,4 +42,5 @@ Muốn đổi chu kỳ cập nhật: sửa interval trong `src/app/page.tsx` (đ
 ## Ghi chú
 
 - Dữ liệu danh mục nằm trong **localStorage** (theo từng trình duyệt + từng domain). Nếu bạn xoá dữ liệu trình duyệt / đổi máy / đổi browser thì sẽ mất.
+- App có nút **Xuất JSON / Nhập JSON** để backup và chuyển dữ liệu khi đổi domain/trình duyệt.
 - Đây là template cá nhân; bạn có thể mở rộng thêm nhiều coin bằng cách mở rộng API `src/app/api/market/route.ts` + logic tính trong `src/app/page.tsx`.
